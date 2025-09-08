@@ -1,0 +1,23 @@
+.header{
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 2;
+}
+.del{
+  width: 99vw;
+  >div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .languages{
+    display: flex;
+    >button{
+      display: flex;
+      flex-direction: column;
+      height: 50px;
+      width: 75px;
+    }
+  }
+}
