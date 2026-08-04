@@ -7,6 +7,7 @@ import { Card, Carousel, ConfigProvider } from "antd";
 import Image from "next/image";
 import { useEffect, useState } from "react"
 import styles from './Destaques.module.scss'
+
 export default function DestaquesComponent() {
 
   const host = process.env.NEXT_PUBLIC_HOST;
@@ -15,7 +16,7 @@ export default function DestaquesComponent() {
 
   async function fetchDestaques() {
     const result = await getDestaques();
-    console.log(result.data);
+    console.log(result)
     setDestaques(result.data);
   }
 
@@ -49,7 +50,7 @@ export default function DestaquesComponent() {
             <RightCircleFilled />
           </SlickButtonFix>}>
           {destaques.map((destaque) =>
-            <div key={destaque.id} className={styles.carouselImage}>
+            <div key={destaque.id} className={styles.carouselImg}>
               <Image src={`${host}${destaque.Imagens[0].url}`}
                 alt={destaque.Imagens[0].name} width={720} height={240} />
             </div>

@@ -6,6 +6,7 @@ import { Button, Card, ConfigProvider, Dropdown, Menu, message, Space } from 'an
 import Image from 'next/image';
 import { DownOutlined, UserOutlined } from '@ant-design/icons';
 import { MenuProps } from 'antd/lib';
+import Link from 'next/link';
 
 type MenuItem = Required<MenuProps>['items'][number];
 
@@ -123,16 +124,16 @@ export default function Header() {
         }}
       >
         <Card className={styles.del}>
-          <div>
+          <Link href={'/'}>
             <Image src='/images/del-logo.jpg' width={200} height={80}
               alt='logo DEL' />
-          </div>
+          </Link>
           <div>
             <Menu onClick={changeMenuItem} 
             selectedKeys={[current]} 
-            mode='horizontal' 
+            mode='horizontal'
             items={items}
-            style={{minWidth: 350, width: '95%'}}/>
+            style={{minWidth: 350, maxWidth: 460}}/>
           </div>
           <div>
             <div className={styles.languages}>

@@ -35,7 +35,7 @@ export default function MapComponent() {
       <Card title="Onde Estamos"
         style={{ width: 745, height: 450 }}>
         <div className={styles.map}>
-          <APIProvider apiKey={apiKey}>
+          {/* <APIProvider apiKey={apiKey}>
             <Map
               gestureHandling={'greedy'}
               defaultCenter={location}
@@ -51,7 +51,7 @@ export default function MapComponent() {
               <Marker position={location}>
               </Marker>
             </Map>
-          </APIProvider>
+          </APIProvider> */}
         </div>
       </Card>
     </ConfigProvider>

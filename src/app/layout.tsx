@@ -4,7 +4,6 @@ import '@/app/global.scss'
 import 'bootstrap-icons/font/bootstrap-icons.css'
 import Header from './components/Header/Header'
 import PacketProvider from './contexts/PacketContext'
-import { AntdRegistry } from '@ant-design/nextjs-registry'
 import { ConfigProvider } from 'antd'
 import esEs from 'antd/locale/es_ES'
 import Footer from './components/Footer/Footer'
@@ -32,15 +31,13 @@ export default function RootLayout({
   return (
     <html>
       <body>
-        <AntdRegistry>
-          <ConfigProvider locale={esEs}>
-            <PacketProvider>
-              <Header />
-              {children}
-              <Footer/>
-            </PacketProvider>
-          </ConfigProvider>
-        </AntdRegistry>
+        <ConfigProvider locale={esEs}>
+          <PacketProvider>
+            <Header />
+            {children}
+            <Footer />
+          </PacketProvider>
+        </ConfigProvider>
       </body>
     </html>
   )
